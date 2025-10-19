@@ -1,0 +1,19 @@
+
+$primary: #4e46e5;
+$secondary: #f5f5f5;
+$text-color: #333;
+$border-radius: 6px;
+
+.dashboard {
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: center;
+
+  &__actions {
+    margin-top: 2rem;
+
+    button {
+      margin: 0 0.5rem;
+    }
+  }
+}

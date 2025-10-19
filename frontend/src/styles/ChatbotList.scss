@@ -1,0 +1,35 @@
+$primary: #4e46e5;
+$secondary: #f5f5f5;
+$text-color: #333;
+$border-radius: 6px;
+
+
+.bot-list {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  h2 {
+    margin-bottom: 1rem;
+    color: $primary;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+
+      span {
+        color: #666;
+      }
+    }
+  }
+}
